@@ -5,7 +5,6 @@
 * LocalHost Server: [http://localhost:5500/local-npm](http://localhost:5500/local-npm.html#target)
 * Server type: ✔️ Normal + ISCAP Protocol
 * npm leva-icons
-Done!
 ### Lit-Master
 * ltkt -install L_e_V_a_I_c_O_n_S
 * ISCAPIR Server: ✔️ Done
